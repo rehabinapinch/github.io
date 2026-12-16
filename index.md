@@ -2,6 +2,7 @@
 Physical therapist, clinical instructor & shameless vibecoder.
 
 ### 🚀 [Physio Apps](#)
+* **[Lower Limb Diagnostic Atlas](https://rehabinapinch.github.io/assessment/)** - Use this to help with assessing lower limb sport injuries 
 * **[Return2Run App](https://rehabinapinch.github.io/returntorun/)** - Use this for prescribing return-to-run programs
 * **[Rehabilitation Monitoring App](https://rehabinapinch.github.io/rehabtrack/)** - Use this for monitoring load management
 * **[Return2Run Post-Partum App](https://rehabinapinch.github.io/postpartum/)** - Use this for prescribing return-to-run programs for post-partum clients
@@ -10,9 +11,9 @@ Physical therapist, clinical instructor & shameless vibecoder.
 * **[ChartMe](https://rehabinapinch.github.io/chart/)** - Use this to save time charting
 
 ### 📊 [Teaching & Other](#)
-* **[The Running Clinic](https://therunningclinic.com/runners/upcoming-courses-and-public-lectures/)** - Clinical Instructor
+* **[The Running Clinic](https://therunningclinic.com/runners/upcoming-courses-and-public-lectures/)** - Former Clinical Instructor 2022-2026
 * **[Canadian Alliance of Physiotherapy Regulators](https://alliancept.org/)** - National Examiner for Canadian Physiotherapists
-* **[Client Reviews and Clinic Site](https://runrehab.pro/)** - Physical Therapist
+* **[Client Reviews and Clinic Site](https://runrehab.pro/)** - Clinical Work
 
 ### 📝 [About Me](#)
 
