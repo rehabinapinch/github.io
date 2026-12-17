@@ -2,8 +2,8 @@
  
 **Physiotherapist for runners, rock climbers, individuals living with neurological conditions, and the elderly · Clinical instructor · I build free tools for clinicians**
  
-[[LinkedIn](https://img.shields.io/badge/LinkedIn-runrehabpro-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/runrehabpro/)
-[[Clinic](https://img.shields.io/badge/Clinic-runrehab.pro-4A6FA5)](https://runrehab.pro/)
+[[LinkedIn](LinkedIn](https://www.linkedin.com/in/runrehabpro/)
+[[Clinic](runrehabpro](https://runrehab.pro/)
  
 ---
  
