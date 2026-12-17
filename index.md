@@ -1,32 +1,55 @@
-# ![Welcome to My Portfolio](https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=35&pause=1000&color=4A6FA5&width=500&lines=Welcome+to+My+Portfolio)
-Physical therapist, clinical instructor & shameless vibecoder.
-
-### 🚀 [Physio Apps](#)
-* **[Lower Limb Diagnostic Atlas](https://rehabinapinch.github.io/assessment/)** - Use this to help with assessing lower limb sport injuries 
-* **[Return2Run App](https://rehabinapinch.github.io/returntorun/)** - Use this for prescribing return-to-run programs
-* **[Rehabilitation Monitoring App](https://rehabinapinch.github.io/rehabtrack/)** - Use this for monitoring load management
-* **[Return2Run Post-Partum App](https://rehabinapinch.github.io/postpartum/)** - Use this for prescribing return-to-run programs for post-partum clients
-* **[Long Run Marathon App](https://rehabinapinch.github.io/runbuild/)** - Use this to safely build a marathon for recovering runner
-* **[jianshn.com](https://jianshn.com)** - Use this to prescribe clinical exercise videos & instructions
-* **[ChartMe](https://rehabinapinch.github.io/chart/)** - Use this to save time charting
-
-### 📊 [Teaching & Other](#)
-* **[The Running Clinic](https://therunningclinic.com/runners/upcoming-courses-and-public-lectures/)** - Former Clinical Instructor 2022-2026
-* **[Canadian Alliance of Physiotherapy Regulators](https://alliancept.org/)** - National Examiner for Canadian Physiotherapists
-* **[Client Reviews and Clinic Site](https://runrehab.pro/)** - Clinical Work
-
-### 📝 [About Me](#)
-
-Walden is a highly experienced physical therapist and clinical instructor specializing in sports rehabilitation for runners and climbers. With over a decade in the industry, his approach focuses on bridging the gap between the science, reasoning and sport. Apart from treating athletes he also works as a concierge physical therapist for individuals living with stroke, traumatic brain injury, and post-surgical complications.
-
-Professional Background
-Education: Holds two Master’s degrees from UBC (Pulmonary Rehabilitation 2017 and Physical Therapy 2019).
-
-Clinical Experience: Started in 2015 as a kinesiologist, followed by years in acute hospital care (Critical Care, Orthopedics, and Emergency)
-Teaching Experience: Preceptor and educator since 2019 with taking several physical therapy students yearly
-
-Professional and Community Involvement: He is a clinical instructor with The Running Clinic and has worked closely with the YYC Run Crew and Bolder Climbing Community.
-
-
-### 📫 [Contact](#)
-[LinkedIn](https://www.linkedin.com/in/runrehabpro/) | rehabinapinch (at) gmail.com
+# Walden — Physiotherapist & Clinical Educator
+ 
+**Physiotherapist for runners, rock climbers, individuals living with neurological conditions, and the elderly · Clinical instructor · I build free tools for clinicians**
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-runrehabpro-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/runrehabpro/)
+[![Clinic](https://img.shields.io/badge/Clinic-runrehab.pro-4A6FA5)](https://runrehab.pro/)
+ 
+---
+ 
+## Clinical Tools
+ 
+Free web apps I built to make everyday clinical work faster and more consistent.
+ 
+| Tool | Use it for |
+|------|------------|
+| [Lower Limb Diagnostic Atlas](https://rehabinapinch.github.io/assessment/) | Assessing lower-limb sport injuries |
+| [Return2Run](https://rehabinapinch.github.io/returntorun/) | Prescribing return-to-run programs |
+| [Return2Run Postpartum](https://rehabinapinch.github.io/postpartum/) | Return-to-run programs for postpartum clients |
+| [Long Run Marathon Builder](https://rehabinapinch.github.io/runbuild/) | Safely building long-run volume for runners returning from injury |
+| [Rehabilitation Monitoring](https://rehabinapinch.github.io/rehabtrack/) | Monitoring training mechanical load during rehab |
+| [jianshn.com](https://jianshn.com) | Prescribing exercise videos and instructions |
+| [ChartMe](https://rehabinapinch.github.io/chart/) | Faster clinical charting |
+ 
+> These tools support clinical decision-making by licensed health professionals. They are not a substitute for individual assessment or medical advice.
+ 
+---
+ 
+## About
+ 
+I'm a physiotherapist with over a decade in health care, focusing in sports rehabilitation for runners and rock climbers. My work focuses on bridging the gap between the research, clinical reasoning and the sport itself. Alongside treating athletes, I provide concierge physiotherapy for people living with stroke, traumatic brain injury and post-surgical complications.
+ 
+**Education**
+- Masters of Physical Therapy — University of British Columbia (2019)
+- MSc in Rehabilitation Sciences — University of British Columbia (2017)
+- Bachelors of Kinesiology — University of British Columbia (2015)
+ 
+**Clinical experience**
+- Sports physiotherapy — [runrehabpro](https://runrehab.pro/)
+- Geriatrics & Neurophysiotherapy — [Calgary Home Physio](https://calgaryhomephysio.ca)
+- Acute hospital care: critical care, orthopaedics and emergency
+ 
+**Teaching & professional roles**
+- National Examiner — [Canadian Alliance of Physiotherapy Regulators](https://alliancept.org/)
+- Clinical Instructor — [The Running Clinic](https://therunningclinic.com/runners/upcoming-courses-and-public-lectures/) (2022–2026)
+- Clinical preceptor since 2019, supervising several physiotherapy students each year
+ 
+**Community**
+- Worked with the YYC Run Crew and the Bolder Climbing Community
+ 
+---
+ 
+## Contact
+ 
+[LinkedIn](https://www.linkedin.com/in/runrehabpro/) · runrehabpro (at) gmail.com
+ 
