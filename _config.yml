@@ -1,7 +1,8 @@
 theme: jekyll-theme-minimal
-title: ""
-description: ""
+title: Walden | Physiotherapy Tools
+description: Free clinical tools for physiotherapists, built by a physio and clinical educator.
 
-# Optional: Minimal theme specific features
 show_downloads: false
-google_analytics: # UA-XXXXXXXXX-X (if you have one)
+
+# Optional: add a headshot or logo to the sidebar
+# logo: /assets/headshot.jpg
